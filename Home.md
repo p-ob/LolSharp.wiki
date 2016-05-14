@@ -1,24 +1,22 @@
-## Mapped API methods
-
 | Api Method                                                                     	| Wrapper Method 	|
 |--------------------------------------------------------------------------------	|:--------------:	|
-| /api/lol/{region}/v1.2/champion                                                	|                	|
-| /api/lol/{region}/v1.2/champion/{id}                                           	|                	|
-| /championmastery/location/{platformId}/player/{playerId}/champion/{championId} 	|                	|
-| /championmastery/location/{platformId}/player/{playerId}/champions             	|                	|
-| /championmastery/location/{platformId}/player/{playerId}/score                 	|                	|
-| /championmastery/location/{platformId}/player/{playerId}/topchampions          	|                	|
-| /observer-mode/rest/consumer/getSpectatorGameInfo/{platformId}/{summonerId}    	|                	|
+| /api/lol/{region}/v1.2/champion                                                	|        X       	|
+| /api/lol/{region}/v1.2/champion/{id}                                           	|        X       	|
+| /championmastery/location/{platformId}/player/{playerId}/champion/{championId} 	|        X       	|
+| /championmastery/location/{platformId}/player/{playerId}/champions             	|        X       	|
+| /championmastery/location/{platformId}/player/{playerId}/score                 	|        X       	|
+| /championmastery/location/{platformId}/player/{playerId}/topchampions          	|        X       	|
+| /observer-mode/rest/consumer/getSpectatorGameInfo/{platformId}/{summonerId}    	|        X       	|
 | /observer-mode/rest/featured                                                   	|                	|
-| /api/lol/{region}/v1.3/game/by-summoner/{summonerId}/recent                    	|                	|
-| /api/lol/{region}/v2.5/league/by-summoner/{summonerIds}                        	|                	|
+| /api/lol/{region}/v1.3/game/by-summoner/{summonerId}/recent                    	|        X       	|
+| /api/lol/{region}/v2.5/league/by-summoner/{summonerIds}                        	|        X       	|
 | /api/lol/{region}/v2.5/league/by-summoner/{summonerIds}/entry                  	|                	|
 | /api/lol/{region}/v2.5/league/by-team/{teamIds}                                	|                	|
 | /api/lol/{region}/v2.5/league/by-team/{teamIds}/entry                          	|                	|
 | /api/lol/{region}/v2.5/league/challenger                                       	|                	|
 | /api/lol/{region}/v2.5/league/master                                           	|                	|
-| /api/lol/static-data/{region}/v1.2/champion                                    	|                	|
-| /api/lol/static-data/{region}/v1.2/champion/{id}                               	|                	|
+| /api/lol/static-data/{region}/v1.2/champion                                    	|        X       	|
+| /api/lol/static-data/{region}/v1.2/champion/{id}                               	|        X       	|
 | /api/lol/static-data/{region}/v1.2/item                                        	|                	|
 | /api/lol/static-data/{region}/v1.2/item/{id}                                   	|                	|
 | /api/lol/static-data/{region}/v1.2/language-strings                            	|                	|
@@ -34,12 +32,12 @@
 | /api/lol/static-data/{region}/v1.2/versions                                    	|                	|
 | /shards                                                                        	|                	|
 | /shards/{shardRegion}                                                          	|                	|
-| /api/lol/{region}/v2.2/match/{matchId}                                         	|                	|
-| /api/lol/{region}/v2.2/matchlist/by-summoner/{summonerId}                      	|                	|
-| /api/lol/{region}/v1.3/stats/by-summoner/{summonerId}/ranked                   	|                	|
-| /api/lol/{region}/v1.3/stats/by-summoner/{summonerId}/summary                  	|                	|
-| /api/lol/{region}/v1.4/summoner/by-name/{summonerNames}                        	|                	|
-| /api/lol/{region}/v1.4/summoner/{summonerIds}                                  	|                	|
+| /api/lol/{region}/v2.2/match/{matchId}                                         	|        X       	|
+| /api/lol/{region}/v2.2/matchlist/by-summoner/{summonerId}                      	|        X       	|
+| /api/lol/{region}/v1.3/stats/by-summoner/{summonerId}/ranked                   	|        X       	|
+| /api/lol/{region}/v1.3/stats/by-summoner/{summonerId}/summary                  	|        X       	|
+| /api/lol/{region}/v1.4/summoner/by-name/{summonerNames}                        	|        X       	|
+| /api/lol/{region}/v1.4/summoner/{summonerIds}                                  	|        X       	|
 | /api/lol/{region}/v1.4/summoner/{summonerIds}/masteries                        	|                	|
 | /api/lol/{region}/v1.4/summoner/{summonerIds}/name                             	|                	|
 | /api/lol/{region}/v1.4/summoner/{summonerIds}/runes                            	|                	|

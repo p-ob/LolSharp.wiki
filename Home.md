@@ -19,19 +19,19 @@
 | /api/lol/{region}/v2.5/league/master                                           	|        X        	|
 | /api/lol/static-data/{region}/v1.2/champion                                    	|        X       	|
 | /api/lol/static-data/{region}/v1.2/champion/{id}                               	|        X       	|
-| /api/lol/static-data/{region}/v1.2/item                                        	|                	|
-| /api/lol/static-data/{region}/v1.2/item/{id}                                   	|                	|
-| /api/lol/static-data/{region}/v1.2/language-strings                            	|                	|
-| /api/lol/static-data/{region}/v1.2/languages                                   	|                	|
-| /api/lol/static-data/{region}/v1.2/map                                         	|                	|
-| /api/lol/static-data/{region}/v1.2/mastery                                     	|                	|
-| /api/lol/static-data/{region}/v1.2/mastery/{id}                                	|                	|
-| /api/lol/static-data/{region}/v1.2/realm                                       	|                	|
-| /api/lol/static-data/{region}/v1.2/rune                                        	|                	|
-| /api/lol/static-data/{region}/v1.2/rune/{id}                                   	|                	|
-| /api/lol/static-data/{region}/v1.2/summoner-spell                              	|                	|
-| /api/lol/static-data/{region}/v1.2/summoner-spell/{id}                         	|                	|
-| /api/lol/static-data/{region}/v1.2/versions                                    	|                	|
+| /api/lol/static-data/{region}/v1.2/item                                        	|        X        	|
+| /api/lol/static-data/{region}/v1.2/item/{id}                                   	|        X        	|
+| /api/lol/static-data/{region}/v1.2/language-strings                            	|        X        	|
+| /api/lol/static-data/{region}/v1.2/languages                                   	|        X        	|
+| /api/lol/static-data/{region}/v1.2/map                                         	|        X        	|
+| /api/lol/static-data/{region}/v1.2/mastery                                     	|        X        	|
+| /api/lol/static-data/{region}/v1.2/mastery/{id}                                	|        X        	|
+| /api/lol/static-data/{region}/v1.2/realm                                       	|        X        	|
+| /api/lol/static-data/{region}/v1.2/rune                                        	|        X        	|
+| /api/lol/static-data/{region}/v1.2/rune/{id}                                   	|        X        	|
+| /api/lol/static-data/{region}/v1.2/summoner-spell                              	|        X        	|
+| /api/lol/static-data/{region}/v1.2/summoner-spell/{id}                         	|        X        	|
+| /api/lol/static-data/{region}/v1.2/versions                                    	|        X        	|
 | /shards                                                                        	|                	|
 | /shards/{shardRegion}                                                          	|                	|
 | /api/lol/{region}/v2.2/match/{matchId}                                         	|        X       	|

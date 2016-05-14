@@ -1,4 +1,6 @@
-| Api Method                                                                     	| Wrapper Method 	|
+23/43 Endpoints Mapped
+
+| Api Endpoint                                                                   	| RiotClient Method 	|
 |--------------------------------------------------------------------------------	|:--------------:	|
 | /api/lol/{region}/v1.2/champion                                                	|        X       	|
 | /api/lol/{region}/v1.2/champion/{id}                                           	|        X       	|

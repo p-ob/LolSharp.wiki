@@ -7,14 +7,14 @@
 | /championmastery/location/{platformId}/player/{playerId}/score                 	|        X       	|
 | /championmastery/location/{platformId}/player/{playerId}/topchampions          	|        X       	|
 | /observer-mode/rest/consumer/getSpectatorGameInfo/{platformId}/{summonerId}    	|        X       	|
-| /observer-mode/rest/featured                                                   	|                	|
+| /observer-mode/rest/featured                                                   	|        X       	|
 | /api/lol/{region}/v1.3/game/by-summoner/{summonerId}/recent                    	|        X       	|
 | /api/lol/{region}/v2.5/league/by-summoner/{summonerIds}                        	|        X       	|
-| /api/lol/{region}/v2.5/league/by-summoner/{summonerIds}/entry                  	|                	|
-| /api/lol/{region}/v2.5/league/by-team/{teamIds}                                	|                	|
-| /api/lol/{region}/v2.5/league/by-team/{teamIds}/entry                          	|                	|
-| /api/lol/{region}/v2.5/league/challenger                                       	|                	|
-| /api/lol/{region}/v2.5/league/master                                           	|                	|
+| /api/lol/{region}/v2.5/league/by-summoner/{summonerIds}/entry                  	|        X       	|
+| /api/lol/{region}/v2.5/league/by-team/{teamIds}                                	|        X       	|
+| /api/lol/{region}/v2.5/league/by-team/{teamIds}/entry                          	|        X       	|
+| /api/lol/{region}/v2.5/league/challenger                                       	|        X        	|
+| /api/lol/{region}/v2.5/league/master                                           	|        X        	|
 | /api/lol/static-data/{region}/v1.2/champion                                    	|        X       	|
 | /api/lol/static-data/{region}/v1.2/champion/{id}                               	|        X       	|
 | /api/lol/static-data/{region}/v1.2/item                                        	|                	|

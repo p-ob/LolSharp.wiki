@@ -32,16 +32,16 @@
 | /api/lol/static-data/{region}/v1.2/summoner-spell                              	|        X        	|
 | /api/lol/static-data/{region}/v1.2/summoner-spell/{id}                         	|        X        	|
 | /api/lol/static-data/{region}/v1.2/versions                                    	|        X        	|
-| /shards                                                                        	|                	|
-| /shards/{shardRegion}                                                          	|                	|
+| /shards                                                                        	|        X        	|
+| /shards/{shardRegion}                                                          	|        X        	|
 | /api/lol/{region}/v2.2/match/{matchId}                                         	|        X       	|
 | /api/lol/{region}/v2.2/matchlist/by-summoner/{summonerId}                      	|        X       	|
 | /api/lol/{region}/v1.3/stats/by-summoner/{summonerId}/ranked                   	|        X       	|
 | /api/lol/{region}/v1.3/stats/by-summoner/{summonerId}/summary                  	|        X       	|
 | /api/lol/{region}/v1.4/summoner/by-name/{summonerNames}                        	|        X       	|
 | /api/lol/{region}/v1.4/summoner/{summonerIds}                                  	|        X       	|
-| /api/lol/{region}/v1.4/summoner/{summonerIds}/masteries                        	|                	|
-| /api/lol/{region}/v1.4/summoner/{summonerIds}/name                             	|                	|
-| /api/lol/{region}/v1.4/summoner/{summonerIds}/runes                            	|                	|
+| /api/lol/{region}/v1.4/summoner/{summonerIds}/masteries                        	|        X        	|
+| /api/lol/{region}/v1.4/summoner/{summonerIds}/name                             	|        X        	|
+| /api/lol/{region}/v1.4/summoner/{summonerIds}/runes                            	|        X        	|
 | /api/lol/{region}/v2.4/team/by-summoner/{summonerIds}                          	|                	|
 | /api/lol/{region}/v2.4/team/{teamIds}                                          	|                	|

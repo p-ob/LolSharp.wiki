@@ -1,4 +1,4 @@
-36/43 Endpoints Mapped
+41/43 Endpoints Mapped
 
 | Api Endpoint                                                                   	| RiotClient Method 	|
 |--------------------------------------------------------------------------------	|:--------------:	|
